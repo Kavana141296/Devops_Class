@@ -1,1 +1,1 @@
-this is git practice
+this is git practice, this is a test merge conflict
